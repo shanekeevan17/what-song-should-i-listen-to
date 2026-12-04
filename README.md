@@ -50,6 +50,6 @@ This repository includes the application code, brainstorming and design workshee
 
 Add the deployed website URL here after publishing.
 
-# Notes
+# Sources
 
-Songs added through the website are stored in the current application state and are not permanently saved to a database.
+Drafter Tutor by Austin C Bart
