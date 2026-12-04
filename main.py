@@ -2,8 +2,6 @@ from drafter import *
 from dataclasses import dataclass
 import random
 
-set_website_style("7")
-
 @dataclass
 class Song:
     title: str
