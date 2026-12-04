@@ -1121,14 +1121,6 @@ def create_songs():
         Song("RIIVERDANCE", "Beyonce", "Energetic", "Cleaning", "Alternative"),
     ]
 
-initial_state = State(
-    mood="Any",
-    activity="Any",
-    genre="Any",
-    songs=create_songs(),
-    recommendations=[]
-    )
-
 @route
 def home(state: State) -> Page:
     return Page(
