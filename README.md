@@ -48,7 +48,11 @@ This repository includes the application code, brainstorming and design workshee
 
 # Live Website
 
-Add the deployed website URL here after publishing.
+[https://shanekeevan17.github.io/what-song-should-i-listen-to/]
+
+# Video of Website
+
+[https://drive.google.com/file/d/12yS3DKnHLg7M9oBPl-RA1x1XvT4R0jwk/view?usp=sharing]
 
 # Sources
 
