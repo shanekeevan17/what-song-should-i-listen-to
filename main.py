@@ -1223,8 +1223,11 @@ def recommendations(state: State) -> Page:
         Header("Your Song Recommendation!"),
         Header(song.title),
         Text("Artist: " + song.artist),
+        LineBreak(),
         Text("Mood: " + song.mood),
+        LineBreak(),
         Text("Activity: " + song.activity),
+        LineBreak(),
         Text("Genre: " + song.genre),
         Button("Give Me Another", "give_another"),
         Button("Back Home", "home")
